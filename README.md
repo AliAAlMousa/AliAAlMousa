@@ -41,19 +41,13 @@ the Salt Project, Docker, Node.js and IBM.
 | 13 | [seroval](https://github.com/lxsmnsyc/seroval) | Code injection through the serialiser | **Medium** | [GHSA-fhf2-733r-f6f7](https://github.com/lxsmnsyc/seroval/security/advisories/GHSA-fhf2-733r-f6f7#:~:text=AliAAlMousa) |  |
 | 14 | [hapi](https://github.com/hapijs/hapi) | An unvalidated Host header makes the request URL disagree with the routed path | **Medium 4.8** | [GHSA-x4hp-qv36-q775](https://github.com/hapijs/hapi/security/advisories/GHSA-x4hp-qv36-q775#:~:text=AliAAlMousa) |  |
 | 15 | [Tornado](https://github.com/tornadoweb/tornado) | Open redirect that survived the earlier fix | **Low 3.1** | [GHSA-5cjw-f85j-cv6r](https://github.com/tornadoweb/tornado/security/advisories/GHSA-5cjw-f85j-cv6r#:~:text=AliAAlMousa) | [CVE-2026-126347](https://www.cve.org/CVERecord?id=CVE-2026-126347) |
+| 16 | AMD | Detail withheld, pending disclosure | **High 7.3** (my grade) | Accepted, remediation in progress | CVE-2026-131642 (reserved, not yet public) |
+| 17 | Oracle | Detail withheld, pending disclosure | **High 7.8** (my grade) | Accepted, fix due in future releases | None assigned |
+| 18 | Posit | Detail withheld, pending disclosure | **Medium 5.9** (vendor's grade) | Confirmed, credited as Finder | Reserved, no number issued |
+| 19 | Microsoft | Detail withheld, pending disclosure | **High 7.3** (my grade) | Reported, awaiting triage | None assigned |
 
-### Pending disclosure
-
-The reports below are with their vendors and are not yet public. Each vendor has asked that the
-detail be withheld until they publish, so there is no description here and nothing to link to.
-An entry moves to the table above if and when its advisory is published.
-
-| # | Vendor | State | Severity | Graded by | Identifier |
-|---|--------|-------|----------|-----------|------------|
-| 1 | AMD | CVE assigned by AMD; remediation in progress. Pending disclosure. | High 7.3 | Me. AMD have published no grade. | CVE-2026-131642 (reserved, no public record yet) |
-| 2 | Oracle | Accepted; Oracle state it is being addressed in future and supported releases. Credit recorded. Pending disclosure. | High 7.8 | Me. Oracle have published no grade. | None assigned |
-| 3 | Posit | Confirmed; CVE reserved. Credited as Finder. Pending disclosure. | Medium 5.9 | Posit | CVE reserved, number not yet issued |
-| 4 | Microsoft | Reported and acknowledged; case open, awaiting triage. Pending disclosure. | High 7.3 | Me. Microsoft have published no grade. | None |
+Rows 16 to 19 are not yet public. I have withheld the detail at each vendor's request, and each row
+gains its links when the vendor publishes.
 
 ### Where I look
 
