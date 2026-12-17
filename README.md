@@ -21,7 +21,7 @@ the Salt Project, Docker, Node.js and IBM.
   <b>2</b> Critical, both unauthenticated remote code execution &nbsp;·&nbsp;
   <b>5</b> High &nbsp;·&nbsp;
   <b>5</b> CVEs &nbsp;·&nbsp;
-  credited as <b>Finder</b> on <b>12</b> advisories
+  credited as <b>Finder</b> on <b>13</b> advisories
 </p>
 
 | # | Vendor | What it was | Severity | Advisory | CVE |
