@@ -45,8 +45,10 @@ the Salt Project, Docker, Node.js and IBM.
 | 17 | Oracle | Detail withheld, pending disclosure | **High 7.8** (my grade) | Accepted, fix due in future releases | None assigned |
 | 18 | Posit | Detail withheld, pending disclosure | **Medium 5.9** (vendor's grade) | Confirmed, credited as Finder | Reserved, no number issued |
 | 19 | Microsoft | Detail withheld, pending disclosure | **High 7.3** (my grade) | Reported, awaiting triage | None assigned |
+| 20 | Red Hat | Detail withheld, pending disclosure | **High 7.0** (my grade) | Acknowledged, another party reported it first | Assignment pending, no number issued |
+| 21 | NVIDIA | Detail withheld, pending disclosure | **High 8.0** (my grade) | Validated, remediation in progress | None assigned yet |
 
-Rows 16 to 19 are not yet public. I have withheld the detail at each vendor's request, and each row
+Rows 16 to 21 are not yet public. I have withheld the detail at each vendor's request, and each row
 gains its links when the vendor publishes.
 
 ### Where I look
